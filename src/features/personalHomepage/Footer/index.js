@@ -6,8 +6,8 @@ const Footer = () => (
         <Content>Let's talk</Content>
         <Mail href="mailto:jakubwozny27@gmail.com">jakubwozny27@gmail.com</Mail>
         <Info>
-            I'm always open to new projects whenever I have the time.
-            If you have a website, dashboard or mobile app in mind and need some help to make your ideas come to life, feel free to contact me &nbsp;👇
+         I'm open to IT support opportunities where I can help solve technical problems while 
+         continuing to develop my skills in networking and system administration. &nbsp;👇
         </Info>
         <SocialIcons />
     </Wrapper>
