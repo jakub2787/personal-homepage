@@ -10,8 +10,12 @@ const SectionHeader = () => (
             <Content>
                 <Info>This is</Info>
                 <Header>Jakub Woźny</Header>
-                <Text>👨🏻‍💻  I’m a passionate Frontend Developer in love with React,<br /> currently looking for new job opportunities.</Text>
-                <MailButton href="mailto:jakubwozny28@gmail.com">
+                <Text>
+                    👨🏻‍💻 I 'm an aspiring IT Support Specialist interested in networking, system administration and cybersecurity.
+                    <br />
+                    I enjoy troubleshooting technical issues and developing my skills through hands-on projects. 
+                </Text>
+                <MailButton href="mailto:jakubwozny27@gmail.com">
                     <MailIcon />Hire me
                 </MailButton>
             </Content>
