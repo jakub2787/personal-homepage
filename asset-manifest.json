@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.js": "/personal-homepage/static/js/main.73b60be1.js",
+    "main.js": "/personal-homepage/static/js/main.ccc79df8.js",
     "static/js/787.162bc9a0.chunk.js": "/personal-homepage/static/js/787.162bc9a0.chunk.js",
-    "static/media/AuthorPhoto.jpg": "/personal-homepage/static/media/AuthorPhoto.9865a3e52b02cbc292c6.jpg",
+    "static/media/AuthorPhoto.jpg": "/personal-homepage/static/media/AuthorPhoto.4427a6715114c41da1e7.jpg",
     "static/media/InstagramIcon.svg": "/personal-homepage/static/media/InstagramIcon.1bfc2e98c3e2c4d71326c2ab4626eadb.svg",
     "static/media/GithubIcon.svg": "/personal-homepage/static/media/GithubIcon.8cb288f7695ebf4faf8ece1e61e5fcfc.svg",
     "static/media/buttonIcon.svg": "/personal-homepage/static/media/buttonIcon.fa345c66237310dcb9f60385c73f8c06.svg",
@@ -13,10 +13,10 @@
     "static/media/Message.svg": "/personal-homepage/static/media/Message.bec00aedf0fc456f7c63ef572ad0f362.svg",
     "static/media/FacebookIcon.svg": "/personal-homepage/static/media/FacebookIcon.4fcd2e5a629788c48eff881bf1586f1a.svg",
     "static/media/icon-spinner.svg": "/personal-homepage/static/media/icon-spinner.8face60613a14587d8fbe570d07ee87c.svg",
-    "main.73b60be1.js.map": "/personal-homepage/static/js/main.73b60be1.js.map",
+    "main.ccc79df8.js.map": "/personal-homepage/static/js/main.ccc79df8.js.map",
     "787.162bc9a0.chunk.js.map": "/personal-homepage/static/js/787.162bc9a0.chunk.js.map"
   },
   "entrypoints": [
-    "static/js/main.73b60be1.js"
+    "static/js/main.ccc79df8.js"
   ]
 }
